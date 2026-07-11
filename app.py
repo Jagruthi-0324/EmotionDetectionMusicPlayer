@@ -311,11 +311,12 @@ with st.container():
             async_processing=True
         )
         
-        if ctx.video_transformer:
+        if ctx and hasattr(ctx, "video_transformer") and ctx.video_transformer is not None:
             face_emo = ctx.video_transformer.latest_emotion
             st.session_state.face_emotion = face_emo
             st.metric("Face Detect", face_emo.capitalize() if face_emo else "Waiting...")
-        st.markdown("</div>", unsafe_allow_html=True)
+        else:
+            st.metric("Face Detect", "Waiting...")
 
     # --- Column 2: Verbal (Text) ---
     with col2:

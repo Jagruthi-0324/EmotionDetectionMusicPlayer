@@ -70,3 +70,5 @@ streamlit run app.py
 **Jagruthi Galaba**
 
 GitHub: https://github.com/Jagruthi-0324
+
+Project created by Jagruthi Galaba

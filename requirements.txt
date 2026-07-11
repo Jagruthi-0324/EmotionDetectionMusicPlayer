@@ -1,0 +1,11 @@
+streamlit
+streamlit-webrtc
+opencv-python
+onnxruntime
+numpy
+pillow
+av
+textblob
+SpeechRecognition
+pyaudio
+

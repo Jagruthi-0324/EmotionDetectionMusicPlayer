@@ -1,40 +1,72 @@
-# Face Emotion Music Recommendation App
+# 🎵 Emotion Detection Music Recommendation App
 
-A real-time browser-based AI application that detects facial emotions via webcam and recommends music playlists.
+An AI-powered Streamlit application that detects a user's emotion using facial expression, text, and voice, then recommends music based on the detected mood.
 
-## Features
--   **Real-time Emotion Detection**: Uses `onnxruntime` with the lightweight `ferplus` model to detect Happy, Sad, Angry, Neutral, Surprise, Fear, and Disgust.
--   **Face Detection**: Uses OpenCV Haar Cascades for fast real-time face tracking.
--   **Live Video Feed**: Powered by `streamlit-webrtc`.
--   **Smart Music Recommendation**: Automatically opens a curated YouTube playlist based on your mood.
--   **Stability Check**: Ensures the emotion is stable for 3 seconds before searching, preventing accidental triggers.
+## 🚀 Live Demo
 
-## Installation
+https://emotiondetectionmusicplayer-krtqloztwihjqx7rct56cd.streamlit.app/
 
-1.  **Install Python**: Ensure you have Python 3.8+ installed.
-2.  **Install Dependencies**:
-    ```bash
-    pip install -r requirements.txt
-    ```
-    *Note: The first run will download a small (~10MB) emotion detection model.*
 
-## Running the App
 
-1.  Navigate to the project directory:
-    ```bash
-    cd "c:\Users\Sneha\OneDrive\Desktop\IDP PROJECT"
-    ```
-2.  Run the Streamlit app:
-    ```bash
-    streamlit run app.py
-    ```
-3.  The app will open in your default browser (usually http://localhost:8501).
-4.  Click **Start** to enable the camera.
-5.  Allow browser permission for the webcam.
+## ✨ Features
 
-## Troubleshooting
+- 😊 Face Emotion Detection using OpenCV and ONNX FER+ model
+- 📝 Text Emotion Analysis using TextBlob
+- 🎙️ Voice Emotion Analysis using SpeechRecognition
+- 🎵 Emotion-Based Music Recommendation
+- 🎮 Interactive Games (Tic Tac Toe & AI Joker)
+- 🎨 Modern Streamlit User Interface
 
--   **Camera not working**: Ensure no other app is using the webcam (Zoom, Teams, etc.).
--   **Slow detection**: The app utilizes CPU for detection. If it's too slow, the app automatically skips every other frame to maintain responsiveness.
--   **Model Download**: Ensure you have internet connection on first run to download the ONNX model.
--   **Popup Blocker**: If the YouTube tab doesn't open, check if your browser is blocking popups from localhost. Allow popups for the site.
+## 🛠️ Technologies Used
+
+- Python
+- Streamlit
+- OpenCV
+- ONNX Runtime
+- NumPy
+- TextBlob
+- SpeechRecognition
+- Pillow
+
+## 📂 Project Structure
+
+```
+EmotionDetectionMusicPlayer/
+│── app.py
+│── games.py
+│── emotion-ferplus-8.onnx
+│── requirements.txt
+│── README.md
+```
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Jagruthi-0324/EmotionDetectionMusicPlayer.git
+```
+
+Move into the project folder:
+
+```bash
+cd EmotionDetectionMusicPlayer
+```
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## 👩‍💻 Author
+
+**Jagruthi Galaba**
+
+GitHub: https://github.com/Jagruthi-0324

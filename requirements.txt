@@ -7,5 +7,3 @@ pillow
 av
 textblob
 SpeechRecognition
-pyaudio
-
